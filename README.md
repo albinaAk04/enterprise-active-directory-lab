@@ -1,80 +1,96 @@
-# Enterprise Active Directory Lab
+# 🏢 Enterprise Active Directory Lab
 
-## Overview
-
-This project documents a simulated enterprise Windows environment built as part of my IT and cybersecurity training.
-
-The lab demonstrates:
-
-- Active Directory Domain Services
-- DNS
-- DHCP
-- Group Policy
-- User and Group Management
-- Organizational Units
-- Windows Client Administration
-- PowerShell Automation
+> A simulated enterprise Windows environment demonstrating Active Directory administration, enterprise networking services, Group Policy management, and PowerShell automation.
 
 ---
 
-## Enterprise Environment
+# 📌 Project Overview
 
-Company Name:
+This project documents the design and administration of a simulated enterprise Windows infrastructure for **Akhadova Technologies**.
 
-**Akhadova Technologies**
-
-Domain:
-
-```
-corp.akhadova.local
-```
-
-Departments
-
-- IT
-- HR
-- Finance
-- Sales
-- Marketing
-- Executive
+The lab demonstrates how enterprise IT administrators deploy, configure, and manage core Microsoft technologies in a business environment.
 
 ---
 
-## Technologies
+# 🎯 Objectives
 
-- Windows Server
-- Active Directory
-- DNS
-- DHCP
-- Group Policy
-- PowerShell
-- Windows Client
-
----
-
-## Skills Demonstrated
-
-- User provisioning
-- Security group management
-- Domain administration
-- Password management
-- Enterprise troubleshooting
-- PowerShell scripting
-- Windows administration
+- Build an enterprise Active Directory environment
+- Configure DNS and DHCP
+- Create Organizational Units
+- Manage users and security groups
+- Apply Group Policies
+- Automate administrative tasks with PowerShell
+- Document the environment using professional engineering practices
 
 ---
 
-## Repository Structure
+# 🛠 Technologies
 
-```
+| Infrastructure | Administration | Automation |
+|---------------|---------------|------------|
+| Active Directory | Group Policy | PowerShell |
+| Windows Server | User Management | Active Directory Module |
+| DNS | Organizational Units | CSV Automation |
+| DHCP | Security Groups | Reporting |
+
+---
+
+# 🏗 Enterprise Architecture
+
+➡️ See the complete architecture here:
+
+**[Enterprise Architecture](docs/architecture.md)**
+
+---
+
+# 📂 Repository Structure
+
+```text
+enterprise-active-directory-lab/
+
+README.md
+
 docs/
+architecture.md
+
 powershell/
-screenshots/
+
+images/
+
 diagrams/
 ```
 
 ---
 
-## Status
+# 🚀 Skills Demonstrated
 
-🚧 Project documentation in progress.
+- Enterprise Windows Administration
+- Active Directory
+- DNS
+- DHCP
+- Organizational Units
+- User Management
+- Group Policy
+- Windows Networking
+- PowerShell Automation
+- Technical Documentation
+
+---
+
+# 📚 Future Improvements
+
+- Microsoft Entra ID
+- Microsoft 365
+- Microsoft Intune
+- Microsoft Defender
+- PowerShell Automation Expansion
+- Security Hardening
+- Windows Event Logging
+
+---
+
+# 👩‍💻 Author
+
+**Albina Akhadova**
+
+Cybersecurity & Enterprise IT Portfolio
